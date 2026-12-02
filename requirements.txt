@@ -1,0 +1,7 @@
+flask>=3.0
+requests>=2.31
+pillow>=10.0
+# Live mode on the Raspberry Pi only (you already have these for check_board.py):
+# ultralytics
+# opencv-python-headless
+# gpiozero

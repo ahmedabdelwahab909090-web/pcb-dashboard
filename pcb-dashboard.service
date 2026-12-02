@@ -1,0 +1,16 @@
+[Unit]
+Description=PCB Inspection Dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/pcb-dashboard
+Environment=DEMO=0
+# Environment=API_KEY=change-me
+ExecStart=/home/pi/pcb-dashboard/venv/bin/python app.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
